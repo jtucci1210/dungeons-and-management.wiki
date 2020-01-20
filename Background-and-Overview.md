@@ -1,1 +1,1 @@
-to fill
+Dungeons and Management is a character building and game play aid for the popular role playing game, Dungeons and Dragons. 
