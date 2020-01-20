@@ -21,4 +21,4 @@ Routes:
 * `/characters/new`
   * CharacterCreateForm
 * `/profile/:id`
-  * CharacterProfile
+  * UserProfile
