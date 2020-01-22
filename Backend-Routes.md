@@ -12,15 +12,16 @@
 + `POST /api/users/login` - log in
 
 ### `characters`
-+ `GET /api/characters` - returns pojo of all characters
-+ `GET /api/characters/:charId` - returns pojo of character
++ `GET /api/characters/users/:user_id` - returns array of pojos of all characters belonging to a user
++ `GET /api/characters/:id` - returns pojo of character
 + `POST /api/characters/create` - creates a character
-+ `PATCH /api/characters/:charId` - updates character
-+ `DELETE /api/characters/:charId` - removes the character
++ `PATCH /api/characters/:id/edit` - updates character
++ `DELETE /api/characters/:id` - removes the character
 
 ### `campaigns`
-+ `GET /api/campaigns/:campId` - returns pojo of campaign info
++ `GET /api/campaigns/:id` - returns pojo of campaign info
 + `POST /api/campaigns/create` - creates a campaign
-+ `PATCH /api/campaigns/:campId/join` - add character to campaign
-+ `DELETE /api/campaigns/:campId/delete` - deletes the campaign
++ `PATCH /api/campaigns/:id/join` - adds a character to campaign
++ `PATCH /api/campaigns/:id/leave` - removes a character from a campaign
++ `DELETE /api/campaigns/:id/delete` - deletes the campaign
 
