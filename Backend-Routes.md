@@ -23,5 +23,5 @@
 + `POST /api/campaigns/create` - creates a campaign
 + `PATCH /api/campaigns/:id/join` - adds a character to campaign
 + `PATCH /api/campaigns/:id/leave` - removes a character from a campaign
-+ `DELETE /api/campaigns/:id/delete` - deletes the campaign
++ `DELETE /api/campaigns/:id` - deletes the campaign
 
