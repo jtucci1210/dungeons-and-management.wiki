@@ -21,9 +21,8 @@
 
 ### `campaigns`
 + `GET /api/campaigns/:id` - returns pojo of campaign info and array of characters and their info
-+ `Post /api/campaigns/fetch` - finds campaign by it's camp key and returns pojo of campaign info and array of characters and their info
++ `Post /api/campaigns/fetch` - finds campaign by it's camp key and returns pojo of campaign info and array of characters and their info. Also adds character to campaign if it is not already part of it.
 + `POST /api/campaigns/create` - creates a campaign and returns returns pojo of campaign
-+ `PATCH /api/campaigns/:id/join` - adds a character to campaign
 + `PATCH /api/campaigns/:id/leave` - removes a character from a campaign
 + `DELETE /api/campaigns/:id` - deletes the campaign
 
