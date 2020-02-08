@@ -3,6 +3,7 @@
 
 * Root
   * App 
+     * Modal
      * Navigation Bar
      * Components
      * Footer
@@ -13,12 +14,14 @@ Routes:
 * `/`
   * Splash
 * `/home`
-  * CharacterIndexForm
-* `/characters/:id`
-  * CharacterShowForm
-* `/campaign/:id`
-  * CampaignForm
+  * HomePage
+* `/characters/:characterId`
+  * CharacterShowContainer
+* `/campaign/:campid`
+  * CampaignContainer
 * `/characters/new`
-  * CharacterCreateForm
-* `/profile/:id`
-  * UserProfile
+  * CharacterCreateFormContainer
+* `/tutorial/createCharacter`
+  * CharacterCreateTutorial
+* `/tutorial/campaign`
+  * CampaignTutorial
